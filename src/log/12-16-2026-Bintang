@@ -1,0 +1,253 @@
+"LOG TESTING Worspace Member"
+
+First Test
+================================================= test session starts =================================================
+platform win32 -- Python 3.14.11, pytest-9.2.0, pluggy-1.7.0 -- D:\Testing\Workspace Member 2\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Testing\Workspace Member 2
+configfile: pytest.ini
+collected 5 items
+
+test_workspace_members.py::test_01_boards_page_shows_workspaces
+[SCREENSHOT] PASSED: screenshots\PASSED_test_01_boards_page_shows_workspaces.png
+PASSED                                           [ 20%]
+test_workspace_members.py::test_02_create_workspace
+[SCREENSHOT] PASSED: screenshots\PASSED_test_02_create_workspace.png
+PASSED                                                       [ 40%]
+test_workspace_members.py::test_03_members_page_opens
+[SCREENSHOT] FAILED: screenshots\FAILED_test_03_members_page_opens.png
+[DEBUG] Page details saved: screenshots\FAILED_test_03_members_page_opens.txt  (send this file if the test keeps failing)
+ERROR                                                      [ 60%]
+test_workspace_members.py::test_04_members_page_lists_you_as_admin
+[SCREENSHOT] FAILED: screenshots\FAILED_test_04_members_page_lists_you_as_admin.png
+[DEBUG] Page details saved: screenshots\FAILED_test_04_members_page_lists_you_as_admin.txt  (send this file if the test keeps failing)
+ERROR                                         [ 80%]
+test_workspace_members.py::test_05_invite_dialog_opens_without_sending
+[SCREENSHOT] FAILED: screenshots\FAILED_test_05_invite_dialog_opens_without_sending.png
+[DEBUG] Page details saved: screenshots\FAILED_test_05_invite_dialog_opens_without_sending.txt  (send this file if the test keeps failing)
+ERROR                                     [100%]
+
+======================================================= ERRORS ========================================================
+____________________________________ ERROR at setup of test_03_members_page_opens _____________________________________
+
+logged_in_browser = <selenium.webdriver.chrome.webdriver.WebDriver (session="06d69225ba501936ef5a9f9a5123bd9a")>
+
+    @pytest.fixture
+    def logged_in_driver(logged_in_browser):
+        """The logged-in browser, brought back to the Trello home page before each test."""
+>       go_home(logged_in_browser)
+
+conftest.py:127:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+conftest.py:279: in go_home
+    WebDriverWait(driver, 30).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="06d69225ba501936ef5a9f9a5123bd9a")>
+method = <function go_home.<locals>.<lambda> at 0x00000180866C9A60>, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+
+        Returns:
+            The result of the last call to `method`.
+
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+venv\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException
+______________________________ ERROR at setup of test_04_members_page_lists_you_as_admin ______________________________
+
+logged_in_browser = <selenium.webdriver.chrome.webdriver.WebDriver (session="06d69225ba501936ef5a9f9a5123bd9a")>
+
+    @pytest.fixture
+    def logged_in_driver(logged_in_browser):
+        """The logged-in browser, brought back to the Trello home page before each test."""
+>       go_home(logged_in_browser)
+
+conftest.py:127:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+conftest.py:279: in go_home
+    WebDriverWait(driver, 30).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="06d69225ba501936ef5a9f9a5123bd9a")>
+method = <function go_home.<locals>.<lambda> at 0x00000180866C9640>, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+
+        Returns:
+            The result of the last call to `method`.
+
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+venv\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException
+____________________________ ERROR at setup of test_05_invite_dialog_opens_without_sending ____________________________
+
+logged_in_browser = <selenium.webdriver.chrome.webdriver.WebDriver (session="06d69225ba501936ef5a9f9a5123bd9a")>
+
+    @pytest.fixture
+    def logged_in_driver(logged_in_browser):
+        """The logged-in browser, brought back to the Trello home page before each test."""
+>       go_home(logged_in_browser)
+
+conftest.py:127:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+conftest.py:279: in go_home
+    WebDriverWait(driver, 30).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="06d69225ba501936ef5a9f9a5123bd9a")>
+method = <function go_home.<locals>.<lambda> at 0x00000180866C99B0>, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+
+        Returns:
+            The result of the last call to `method`.
+
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+venv\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException
+=============================================== short test summary info ===============================================
+ERROR test_workspace_members.py::test_03_members_page_opens - selenium.common.exceptions.TimeoutException: Message:
+ERROR test_workspace_members.py::test_04_members_page_lists_you_as_admin - selenium.common.exceptions.TimeoutException: Message:
+ERROR test_workspace_members.py::test_05_invite_dialog_opens_without_sending - selenium.common.exceptions.TimeoutException: Message:
+======================================= 2 passed, 3 errors in 126.58s (0:02:06) =======================================
+
+Second test (because the 3rd until 5th test couldnt run simultaneously)
+
+============================= test session starts =============================
+platform win32 -- Python 3.14.11, pytest-9.2.0, pluggy-1.7.0 -- D:\Testing\Workspace Member 2\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Testing\Workspace Member 2
+configfile: pytest.ini
+collecting ... collected 5 items / 2 deselected / 3 selected
+
+test_workspace_members.py::test_03_members_page_opens 
+[SCREENSHOT] PASSED: screenshots\PASSED_test_03_members_page_opens.png
+PASSED             [ 33%]
+test_workspace_members.py::test_04_members_page_lists_you_as_admin 
+[SCREENSHOT] PASSED: screenshots\PASSED_test_04_members_page_lists_you_as_admin.png
+PASSED [ 66%]
+test_workspace_members.py::test_05_invite_dialog_opens_without_sending 
+[SCREENSHOT] PASSED: screenshots\PASSED_test_05_invite_dialog_opens_without_sending.png
+PASSED [100%]
+
+====================== 3 passed, 2 deselected in 34.96s =======================
+
+So basically all ran successfully but needs to be run seperately
