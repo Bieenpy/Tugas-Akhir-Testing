@@ -1,0 +1,128 @@
+"LOG TESTING PUBLIC PAGES"
+
+================================================= test session starts =================================================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0 -- C:\SELENIUM\person4_public_pages\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\SELENIUM\person4_public_pages
+configfile: pytest.ini
+collected 10 items
+
+test_profile_navigation.py::test_01_member_menu_button_is_visible_after_login
+[SCREENSHOT] PASSED: screenshots\PASSED_test_01_member_menu_button_is_visible_after_login.png
+PASSED                             [ 10%]
+test_profile_navigation.py::test_02_member_menu_shows_profile_link
+[SCREENSHOT] PASSED: screenshots\PASSED_test_02_member_menu_shows_profile_link.png
+PASSED                                        [ 20%]
+test_profile_navigation.py::test_03_profile_link_opens_profile_page
+[SCREENSHOT] PASSED: screenshots\PASSED_test_03_profile_link_opens_profile_page.png
+PASSED                                       [ 30%]
+test_profile_navigation.py::test_04_profile_page_shows_username_and_bio_fields
+[SCREENSHOT] PASSED: screenshots\PASSED_test_04_profile_page_shows_username_and_bio_fields.png
+PASSED                            [ 40%]
+test_profile_navigation.py::test_05_trello_logo_returns_to_boards_page
+[SCREENSHOT] FAILED: screenshots\FAILED_test_05_trello_logo_returns_to_boards_page.png
+[DEBUG] Page details saved: screenshots\FAILED_test_05_trello_logo_returns_to_boards_page.txt  (send this file if the test keeps failing)
+FAILED                                    [ 50%]
+test_public_pages.py::test_01_homepage_title_contains_trello
+[SCREENSHOT] FAILED: screenshots\FAILED_test_01_homepage_title_contains_trello.png
+[DEBUG] Page details saved: screenshots\FAILED_test_01_homepage_title_contains_trello.txt  (send this file if the test keeps failing)
+FAILED                                              [ 60%]
+test_public_pages.py::test_02_homepage_has_login_link
+[SCREENSHOT] PASSED: screenshots\PASSED_test_02_homepage_has_login_link.png
+PASSED                                                     [ 70%]
+test_public_pages.py::test_03_login_link_opens_login_page
+[SCREENSHOT] PASSED: screenshots\PASSED_test_03_login_link_opens_login_page.png
+PASSED                                                 [ 80%]
+test_public_pages.py::test_04_pricing_page_shows_plans
+[SCREENSHOT] PASSED: screenshots\PASSED_test_04_pricing_page_shows_plans.png
+PASSED                                                    [ 90%]
+test_public_pages.py::test_05_templates_page_opens
+[SCREENSHOT] PASSED: screenshots\PASSED_test_05_templates_page_opens.png
+PASSED                                                        [100%]
+
+====================================================== FAILURES =======================================================
+_____________________________________ test_05_trello_logo_returns_to_boards_page ______________________________________
+
+logged_in_driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="a9c581d5e8c12dedeed9fbd3d9625d16")>
+
+    def test_05_trello_logo_returns_to_boards_page(logged_in_driver):
+        open_profile(logged_in_driver)
+>       click(logged_in_driver, HOME_LINK)
+
+test_profile_navigation.py:36:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+conftest.py:194: in click
+    el = wait_first(driver, selectors, timeout, clickable=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+conftest.py:183: in wait_first
+    return WebDriverWait(driver, timeout).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="a9c581d5e8c12dedeed9fbd3d9625d16")>
+method = <function wait_first.<locals>.find at 0x000001D837B6D900>
+message = 'None of these elements were found: ["a[aria-label=\'Back to home\']", "//a[contains(@aria-label,\'home\')]"]'
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+
+        Returns:
+            The result of the last call to `method`.
+
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message: None of these elements were found: ["a[aria-label='Back to home']", "//a[contains(@aria-label,'home')]"]
+
+venv\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException
+_______________________________________ test_01_homepage_title_contains_trello ________________________________________
+
+driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="7c9734dc44cdeadf85eb97a2ba53d50f")>
+
+    def test_01_homepage_title_contains_trello(driver):
+        open_page(driver, "https://trello.com")
+>       assert "trello" in driver.title.lower()
+E       assert 'trello' in 'capture, organize, and tackle your to-dos from anywhere'
+E        +  where 'capture, organize, and tackle your to-dos from anywhere' = <built-in method lower of str object at 0x000001D837BAB1B0>()
+E        +    where <built-in method lower of str object at 0x000001D837BAB1B0> = 'Capture, organize, and tackle your to-dos from anywhere'.lower
+E        +      where 'Capture, organize, and tackle your to-dos from anywhere' = <selenium.webdriver.chrome.webdriver.WebDriver (session="7c9734dc44cdeadf85eb97a2ba53d50f")>.title
+
+test_public_pages.py:20: AssertionError
+=============================================== short test summary info ===============================================
+FAILED test_profile_navigation.py::test_05_trello_logo_returns_to_boards_page - selenium.common.exceptions.TimeoutException: Message: None of these elements were found: ["a[aria-label='Back to ho...
+FAILED test_public_pages.py::test_01_homepage_title_contains_trello - assert 'trello' in 'capture, organize, and tackle your to-dos from anywhere'
+======================================= 2 failed, 8 passed in 123.92s (0:02:03) =======================================
