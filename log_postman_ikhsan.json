@@ -1,4 +1,4 @@
-POST - Create List
+//POST - Create List
 {
     "limits": {},
     "id": "6b2b219cc11df77438e90cd2",
@@ -15,7 +15,7 @@ POST - Create List
     }
 }
 
-GET - Detail List
+//GET - Detail List
 {
     "id": "6b2b219cc11df77438e90cd2",
     "name": "List P2",
@@ -39,7 +39,7 @@ PUT - Rename List
     "pos": 8192
 }
 
-PUT - Archive List
+//PUT - Archive List
 {
     "id": "6b2b219cc11df77438e90cd2",
     "name": "List P2 Renamed",
@@ -53,7 +53,7 @@ PUT - Archive List
     }
 }
 
-POST - Create List Without Name
+//POST - Create List Without Name
 {
     "message": "invalid value for name",
     "error": "BAD_REQUEST_ERROR"
