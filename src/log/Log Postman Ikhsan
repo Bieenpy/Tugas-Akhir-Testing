@@ -1,1 +1,60 @@
+POST - Create List
+{
+    "limits": {},
+    "id": "6b2b219cc11df77438e90cd2",
+    "name": "List P2",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b2b2117130a648dddeb2d22",
+    "pos": 8192,
+    "subscribed": false,
+    "softLimit": null,
+    "type": null,
+    "datasource": {
+        "filter": false
+    }
+}
 
+GET - Detail List
+{
+    "id": "6b2b219cc11df77438e90cd2",
+    "name": "List P2",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b2b2117130a648dddeb2d22",
+    "pos": 8192,
+    "type": null,
+    "datasource": {
+        "filter": false
+    }
+}
+
+PUT - Rename List
+{
+    "id": "6b2b219cc11df77438e90cd2",
+    "name": "List P2 Renamed",
+    "closed": false,
+    "color": null,
+    "idBoard": "6b2b2117130a648dddeb2d22",
+    "pos": 8192
+}
+
+PUT - Archive List
+{
+    "id": "6b2b219cc11df77438e90cd2",
+    "name": "List P2 Renamed",
+    "closed": true,
+    "color": null,
+    "idBoard": "6b2b2117130a648dddeb2d22",
+    "pos": 8192,
+    "type": null,
+    "datasource": {
+        "filter": false
+    }
+}
+
+POST - Create List Without Name
+{
+    "message": "invalid value for name",
+    "error": "BAD_REQUEST_ERROR"
+}
