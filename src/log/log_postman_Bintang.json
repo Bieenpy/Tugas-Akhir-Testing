@@ -1,0 +1,333 @@
+//GET- Member me
+{
+    "id": "6b10fc4c59e881ca7dc783c5",
+    "aaId": "712020:ca128953-1805-4f23-b420-772784bbac44",
+    "activityBlocked": false,
+    "avatarHash": "25f7fc49236be597fdd617a51c230812",
+    "avatarUrl": "https://trello-members.s3.amazonaws.com/6b10fc4c59e881ca7dc783c5/25f7fc49236be597fdd617a51c230812",
+    "bio": "",
+    "bioData": null,
+    "confirmed": true,
+    "fullName": "BinprOwO",
+    "idEnterprise": null,
+    "idEnterprisesDeactivated": [],
+    "idMemberReferrer": null,
+    "idPremOrgsAdmin": [
+        "6b10fc564fdd7cbbe2e8f3bc"
+    ],
+    "initials": "B",
+    "memberType": "normal",
+    "nonPublic": {},
+    "nonPublicAvailable": true,
+    "products": [],
+    "url": "https://trello.com/u/binprowo",
+    "username": "binprowo",
+    "dateLastImpression": "2026-12-23T02:50:41.058Z",
+    "status": "disconnected",
+    "aaBlockSyncUntil": null,
+    "aaEmail": "riusan15@gmail.com",
+    "avatarSource": "none",
+    "credentialsRemovedCount": 0,
+    "dateLastActive": "2026-12-10T05:15:12.852Z",
+    "domainClaimed": null,
+    "email": "riusan15@gmail.com",
+    "gravatarHash": "b3cc6c290c4fcbfa5efa398df5ab5eba",
+    "idBoards": [
+        "6b19169595ef46d29deb65df",
+        "6b193b8500ecc976693ec741",
+        "6b1957062fe911459fae4089",
+        "6b1a3556c6ceb9ea7d275ed7",
+        "6b1a386e5a9e50d4a2cb3d0f"
+    ],
+    "idOrganizations": [
+        "6b10fc564fdd7cbbe2e8f3bc"
+    ],
+    "idEnterprisesAdmin": [],
+    "limits": {
+        "boards": {
+            "totalPerMember": {
+                "status": "ok",
+                "disableAt": 4500,
+                "warnAt": 3600
+            }
+        },
+        "orgs": {
+            "totalPerMember": {
+                "status": "ok",
+                "disableAt": 850,
+                "warnAt": 680
+            }
+        }
+    },
+    "loginTypes": [
+        "atlassian"
+    ],
+    "marketingOptIn": {
+        "optedIn": true,
+        "date": "2026-12-03T05:21:22.383Z"
+    },
+    "messagesDismissed": [],
+    "nodeId": "ari:cloud:trello::user/6b10fc4c59e881ca7dc783c5",
+    "oneTimeMessagesDismissed": [
+        "sent-possible-new-signup-event",
+        "oauth2-announcement-your-apps",
+        "oauth2-announcement-app-page",
+        "oauth2-new-lozenge-app-page",
+        "team-template-picker-6b10fc564fdd7cbbe2e8f3bc",
+        "premium-trial-modal-message-dismissed-for-ws-6b10fc564fdd7cbbe2e8f3bc",
+        "1p-ads-jira-template-picker-workspace-boards-home",
+        "aibb-create-button-discovery-spotlight",
+        "aibb-with-refinements-create-button-discovery-spotlight"
+    ],
+    "sessionType": null,
+    "prefs": {
+        "sendSummaries": true,
+        "minutesBetweenSummaries": 60,
+        "minutesBeforeDeadlineToNotify": 60,
+        "colorBlind": false,
+        "keyboardShortcutsEnabled": true,
+        "locale": "en-US",
+        "timezoneInfo": {},
+        "privacy": {
+            "fullName": "public",
+            "avatar": "public"
+        }
+    },
+    "trophies": [],
+    "uploadedAvatarHash": null,
+    "uploadedAvatarUrl": null,
+    "premiumFeatures": [],
+    "isAaMastered": true,
+    "ixUpdate": "30"
+}
+
+//GET - Board Detail
+{
+    "id": "6b2b389088459cda6da4c466",
+    "name": "QA Group Board",
+    "desc": "",
+    "descData": null,
+    "closed": false,
+    "idOrganization": "6b10fc564fdd7cbbe2e8f3bc",
+    "idEnterprise": null,
+    "pinned": false,
+    "url": "https://trello.com/b/ErCjcg6E/qa-group-board",
+    "shortUrl": "https://trello.com/b/ErCjcg6E",
+    "prefs": {
+        "permissionLevel": "private",
+        "hideVotes": false,
+        "voting": "disabled",
+        "comments": "members",
+        "invitations": "members",
+        "selfJoin": true,
+        "cardCovers": true,
+        "showCompleteStatus": true,
+        "cardCounts": false,
+        "isTemplate": false,
+        "cardAging": "regular",
+        "calendarFeedEnabled": false,
+        "hiddenPluginBoardButtons": [],
+        "switcherViews": [
+            {
+                "viewType": "Board",
+                "enabled": true
+            },
+            {
+                "viewType": "Table",
+                "enabled": true
+            },
+            {
+                "viewType": "Calendar",
+                "enabled": false
+            },
+            {
+                "viewType": "Dashboard",
+                "enabled": false
+            },
+            {
+                "viewType": "Timeline",
+                "enabled": false
+            },
+            {
+                "viewType": "Map",
+                "enabled": false
+            }
+        ],
+        "autoArchive": null,
+        "background": "blue",
+        "backgroundColor": "#0079BF",
+        "backgroundDarkColor": null,
+        "backgroundImage": null,
+        "backgroundDarkImage": null,
+        "backgroundImageScaled": null,
+        "backgroundTile": false,
+        "backgroundBrightness": "dark",
+        "sharedSourceUrl": null,
+        "backgroundBottomColor": "#0079BF",
+        "backgroundTopColor": "#0079BF",
+        "canBePublic": true,
+        "canBeEnterprise": true,
+        "canBeOrg": true,
+        "canBePrivate": true,
+        "canInvite": true
+    },
+    "labelNames": {
+        "green": "",
+        "yellow": "",
+        "orange": "",
+        "red": "",
+        "purple": "",
+        "blue": "",
+        "sky": "",
+        "lime": "",
+        "pink": "",
+        "black": "",
+        "green_dark": "",
+        "yellow_dark": "",
+        "orange_dark": "",
+        "red_dark": "",
+        "purple_dark": "",
+        "blue_dark": "",
+        "sky_dark": "",
+        "lime_dark": "",
+        "pink_dark": "",
+        "black_dark": "",
+        "green_light": "",
+        "yellow_light": "",
+        "orange_light": "",
+        "red_light": "",
+        "purple_light": "",
+        "blue_light": "",
+        "sky_light": "",
+        "lime_light": "",
+        "pink_light": "",
+        "black_light": ""
+    }
+}
+
+//PUT - Update Board Description
+{
+    "id": "6b2b389088459cda6da4c466",
+    "name": "QA Group Board",
+    "desc": "Description from Postman",
+    "descData": {
+        "emoji": {}
+    },
+    "closed": false,
+    "idOrganization": "6b10fc564fdd7cbbe2e8f3bc",
+    "idEnterprise": null,
+    "pinned": false,
+    "url": "https://trello.com/b/ErCjcg6E/qa-group-board",
+    "shortUrl": "https://trello.com/b/ErCjcg6E",
+    "prefs": {
+        "permissionLevel": "private",
+        "hideVotes": false,
+        "voting": "disabled",
+        "comments": "members",
+        "invitations": "members",
+        "selfJoin": true,
+        "cardCovers": true,
+        "showCompleteStatus": true,
+        "cardCounts": false,
+        "isTemplate": false,
+        "cardAging": "regular",
+        "calendarFeedEnabled": false,
+        "hiddenPluginBoardButtons": [],
+        "switcherViews": [
+            {
+                "viewType": "Board",
+                "enabled": true
+            },
+            {
+                "viewType": "Table",
+                "enabled": true
+            },
+            {
+                "viewType": "Calendar",
+                "enabled": false
+            },
+            {
+                "viewType": "Dashboard",
+                "enabled": false
+            },
+            {
+                "viewType": "Timeline",
+                "enabled": false
+            },
+            {
+                "viewType": "Map",
+                "enabled": false
+            }
+        ],
+        "autoArchive": null,
+        "background": "blue",
+        "backgroundColor": "#0079BF",
+        "backgroundDarkColor": null,
+        "backgroundImage": null,
+        "backgroundDarkImage": null,
+        "backgroundImageScaled": null,
+        "backgroundTile": false,
+        "backgroundBrightness": "dark",
+        "sharedSourceUrl": null,
+        "backgroundBottomColor": "#0079BF",
+        "backgroundTopColor": "#0079BF",
+        "canBePublic": true,
+        "canBeEnterprise": true,
+        "canBeOrg": true,
+        "canBePrivate": true,
+        "canInvite": true
+    },
+    "labelNames": {
+        "green": "",
+        "yellow": "",
+        "orange": "",
+        "red": "",
+        "purple": "",
+        "blue": "",
+        "sky": "",
+        "lime": "",
+        "pink": "",
+        "black": "",
+        "green_dark": "",
+        "yellow_dark": "",
+        "orange_dark": "",
+        "red_dark": "",
+        "purple_dark": "",
+        "blue_dark": "",
+        "sky_dark": "",
+        "lime_dark": "",
+        "pink_dark": "",
+        "black_dark": "",
+        "green_light": "",
+        "yellow_light": "",
+        "orange_light": "",
+        "red_light": "",
+        "purple_light": "",
+        "blue_light": "",
+        "sky_light": "",
+        "lime_light": "",
+        "pink_light": "",
+        "black_light": ""
+    }
+}
+
+//GET- All list in Board
+[
+    {
+        "id": "6b2b3897b6f38831198b658e",
+        "name": "List Utama",
+        "closed": false,
+        "color": null,
+        "idBoard": "6b2b389088459cda6da4c466",  
+        "pos": 16384,
+        "subscribed": false,
+        "softLimit": null,
+        "type": null,
+        "datasource": {
+            "filter": false
+        }
+    }
+]
+
+//GET - Board list without token
+missing scopes
