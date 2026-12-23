@@ -1,0 +1,203 @@
+//post - Create Card
+{
+    "id": "6b2b765f599f153f48e32011",
+    "agent": null,
+    "badges": {
+        "attachments": 0,
+        "fogbugz": "",
+        "checkItems": 0,
+        "checkItemsChecked": 0,
+        "checkItemsEarliestDue": null,
+        "comments": 0,
+        "description": false,
+        "due": null,
+        "dueComplete": false,
+        "lastUpdatedByAi": false,
+        "start": null,
+        "externalSource": null,
+        "attachmentsByType": {
+            "trello": {
+                "board": 0,
+                "card": 0
+            }
+        },
+        "location": false,
+        "votes": 0,
+        "maliciousAttachments": 0,
+        "viewingMemberVoted": false,
+        "subscribed": false
+    },
+    "checkItemStates": [],
+    "closed": false,
+    "dueComplete": false,
+    "dateLastActivity": "2026-12-23T07:21:03.870Z",
+    "desc": "",
+    "descData": {
+        "emoji": {}
+    },
+    "due": null,
+    "dueReminder": null,
+    "email": null,
+    "idBoard": "6b2b74b8325b17e6b603153e",
+    "idChecklists": [],
+    "idList": "6b2b74e07044cd60f6bea656",
+    "idMembers": [],
+    "idMembersVoted": [],
+    "idShort": 2,
+    "idAttachmentCover": null,
+    "labels": [],
+    "idLabels": [],
+    "lastSummaryChangeEventAt": null,
+    "manifest": null,
+    "manualCoverAttachment": false,
+    "name": "Card P4",
+    "nodeId": "ari:cloud:trello::card/workspace/6b19105c74967b97a2e9fb30/6b2b765f599f153f48e32011",
+    "pinned": false,
+    "pos": 140737488355328,
+    "shortLink": "OsTqU3wf",
+    "shortUrl": "https://trello.com/c/OsTqU3wf",
+    "start": null,
+    "subscribed": false,
+    "url": "https://trello.com/c/OsTqU3wf/2-card-p4",
+    "cover": {
+        "idAttachment": null,
+        "color": null,
+        "idUploadedBackground": null,
+        "size": "normal",
+        "brightness": "dark",
+        "yPosition": 0.5,
+        "idPlugin": null
+    },
+    "isTemplate": false,
+    "cardRole": null,
+    "mirrorSourceId": null,
+    "attachments": [],
+    "stickers": [],
+    "limits": {}
+}
+
+//post - Add comment 
+{
+    "id": "6b2b76e25015509ff18f95b1",
+    "idMemberCreator": "6b1910556e7cc135d02cc00d",
+    "data": {
+        "idCard": "6b2b765f599f153f48e32011",
+        "idAuthor": "6b1910556e7cc135d02cc00d",
+        "text": "Comment from Postman",
+        "textData": {
+            "emoji": {}
+        },
+        "card": {
+            "id": "6b2b765f599f153f48e32011",
+            "name": "Card P4",
+            "idShort": 2,
+            "shortLink": "OsTqU3wf"
+        },
+        "board": {
+            "id": "6b2b74b8325b17e6b603153e",
+            "name": "QA Group Board",
+            "shortLink": "AOG8jsmz"
+        },
+        "list": {
+            "id": "6b2b74e07044cd60f6bea656",
+            "name": "List Utama"
+        }
+    },
+    "agenticIdentity": null,
+    "appCreator": {
+        "id": "6b191183928ed827c88971e4",
+        "authType": "appKeyToken"
+    },
+    "type": "commentCard",
+    "date": "2026-12-23T07:23:14.564Z",
+    "limits": {
+        "reactions": {
+            "perAction": {
+                "status": "ok",
+                "disableAt": 900,
+                "warnAt": 720
+            },
+            "uniquePerAction": {
+                "status": "ok",
+                "disableAt": 17,
+                "warnAt": 14
+            }
+        }
+    },
+    "display": {
+        "translationKey": "action_comment_on_card",
+        "entities": {
+            "contextOn": {
+                "type": "translatable",
+                "translationKey": "action_on",
+                "hideIfContext": true,
+                "idContext": "6b2b765f599f153f48e32011"
+            },
+            "card": {
+                "type": "card",
+                "hideIfContext": true,
+                "id": "6b2b765f599f153f48e32011",
+                "shortLink": "OsTqU3wf",
+                "text": "Card P4"
+            },
+            "comment": {
+                "type": "comment",
+                "text": "Comment from Postman"
+            },
+            "memberCreator": {
+                "type": "member",
+                "id": "6b1910556e7cc135d02cc00d",
+                "username": "willy68",
+                "text": "Willy"
+            }
+        }
+    },
+    "entities": [
+        {
+            "type": "member",
+            "id": "6b1910556e7cc135d02cc00d",
+            "username": "willy68",
+            "text": "Willy"
+        },
+        {
+            "type": "text",
+            "text": "on",
+            "hideIfContext": true,
+            "idContext": "6b2b765f599f153f48e32011"
+        },
+        {
+            "type": "card",
+            "hideIfContext": true,
+            "id": "6b2b765f599f153f48e32011",
+            "shortLink": "OsTqU3wf",
+            "text": "Card P4"
+        },
+        {
+            "type": "comment",
+            "text": "Comment from Postman"
+        }
+    ],
+    "memberCreator": {
+        "id": "6b1910556e7cc135d02cc00d",
+        "activityBlocked": false,
+        "avatarHash": "c2e929a6d5f9961dcf9a16f1f5362e96",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/6b1910556e7cc135d02cc00d/c2e929a6d5f9961dcf9a16f1f5362e96",
+        "fullName": "Willy",
+        "idMemberReferrer": null,
+        "initials": "W",
+        "nonPublic": {},
+        "nonPublicAvailable": true,
+        "username": "willy68"
+    }
+}
+
+//POST - Create label in board
+{
+    "id": "6b2b776a6d679c09e29eeaed",
+    "idBoard": "6b2b74b8325b17e6b603153e",
+    "name": "Urgent",
+    "color": "red",
+    "uses": 0,
+    "limits": {}
+}
+
