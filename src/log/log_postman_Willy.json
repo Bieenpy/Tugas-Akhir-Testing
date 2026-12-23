@@ -1,1 +1,77 @@
 
+{
+    "id": "6b2b372ebeb5be8637cd4b0d",
+    "agent": null,
+    "badges": {
+        "attachments": 0,
+        "fogbugz": "",
+        "checkItems": 0,
+        "checkItemsChecked": 0,
+        "checkItemsEarliestDue": null,
+        "comments": 0,
+        "description": false,
+        "due": null,
+        "dueComplete": false,
+        "lastUpdatedByAi": false,
+        "start": null,
+        "externalSource": null,
+        "attachmentsByType": {
+            "trello": {
+                "board": 0,
+                "card": 0
+            }
+        },
+        "location": false,
+        "votes": 0,
+        "maliciousAttachments": 0,
+        "viewingMemberVoted": false,
+        "subscribed": false
+    },
+    "checkItemStates": [],
+    "closed": false,
+    "dueComplete": false,
+    "dateLastActivity": "2026-12-23T02:51:26.738Z",
+    "desc": "",
+    "descData": {
+        "emoji": {}
+    },
+    "due": null,
+    "dueReminder": null,
+    "email": null,
+    "idBoard": "6b2b36da6404f0de20cddb4a",
+    "idChecklists": [],
+    "idList": "6b2b37081e535cce1124e3cd",
+    "idMembers": [],
+    "idMembersVoted": [],
+    "idShort": 1,
+    "idAttachmentCover": null,
+    "labels": [],
+    "idLabels": [],
+    "lastSummaryChangeEventAt": null,
+    "manifest": null,
+    "manualCoverAttachment": false,
+    "name": "Card P3",
+    "nodeId": "ari:cloud:trello::card/workspace/6b19105c74967b97a2e9fb30/6b2b372ebeb5be8637cd4b0d",
+    "pinned": false,
+    "pos": 140737488355328,
+    "shortLink": "TeXT9o7L",
+    "shortUrl": "https://trello.com/c/TeXT9o7L",
+    "start": null,
+    "subscribed": false,
+    "url": "https://trello.com/c/TeXT9o7L/1-card-p3",
+    "cover": {
+        "idAttachment": null,
+        "color": null,
+        "idUploadedBackground": null,
+        "size": "normal",
+        "brightness": "dark",
+        "yPosition": 0.5,
+        "idPlugin": null
+    },
+    "isTemplate": false,
+    "cardRole": null,
+    "mirrorSourceId": null,
+    "attachments": [],
+    "stickers": [],
+    "limits": {}
+}
