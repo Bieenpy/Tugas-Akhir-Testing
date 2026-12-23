@@ -191,6 +191,17 @@
     }
 }
 
+//POST - Create checklist 
+{
+    "id": "6b2b77ff701dd5be9061da9e",
+    "name": "Checklist P4",
+    "idBoard": "6b2b74b8325b17e6b603153e",
+    "idCard": "6b2b765f599f153f48e32011",
+    "pos": 140737488355328,
+    "checkItems": [],
+    "limits": {}
+}
+
 //POST - Create label in board
 {
     "id": "6b2b776a6d679c09e29eeaed",
@@ -201,3 +212,7 @@
     "limits": {}
 }
 
+//DELETE - Checklist
+{
+    "limits": {}
+}
